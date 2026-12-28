@@ -1,5 +1,5 @@
 /* Runs first: the light or dark theme you picked, before anything is drawn. */
-window.TASKS_HOME = '/ai';
+window.TASKS_HOME = '/tasks';
 try {
   var t = localStorage.getItem('tasksapp.theme.last');
   if (t === 'light' || t === 'dark') {
